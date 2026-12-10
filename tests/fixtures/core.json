@@ -1,0 +1,4 @@
+[
+  {"version": "6.9.1", "update_type": "major", "package_url": "https://downloads.wordpress.org/release/wordpress-6.9.1.zip"},
+  {"version": "6.8.4", "update_type": "minor", "package_url": "https://downloads.wordpress.org/release/wordpress-6.8.4.zip"}
+]

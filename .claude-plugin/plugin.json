@@ -1,0 +1,30 @@
+{
+  "name": "wordpress-maintenance-skills",
+  "displayName": "WordPress Maintenance Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills that help Claude Code and Codex maintain WordPress sites safely: plan plugin, theme and core updates in risk-ordered batches, find the plugin behind a bug by binary search, verify backups and run restore drills, respond to outages with a calm runbook and status updates in English and Bangla, turn PageSpeed Insights results into WordPress Core Web Vitals fixes, and review wp-config.php and the site for security hardening. Read-only helpers; nothing is changed without your confirmation.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "homepage": "https://github.com/saizul/wordpress-maintenance-skills",
+  "repository": "https://github.com/saizul/wordpress-maintenance-skills",
+  "license": "MIT",
+  "keywords": [
+    "wordpress",
+    "wordpress-maintenance",
+    "wp-cli",
+    "plugin-updates",
+    "plugin-conflict",
+    "backups",
+    "disaster-recovery",
+    "incident-response",
+    "uptime",
+    "core-web-vitals",
+    "pagespeed",
+    "wordpress-security",
+    "agent-skills",
+    "claude-code",
+    "codex"
+  ]
+}

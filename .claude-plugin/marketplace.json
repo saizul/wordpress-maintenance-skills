@@ -1,0 +1,41 @@
+{
+  "name": "wordpress-maintenance-skills",
+  "description": "Agent Skills for WordPress maintenance: safe update plans, plugin conflict bisection, backup checks and restore drills, outage runbooks, Core Web Vitals fixes and security hardening reviews.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "plugins": [
+    {
+      "name": "wordpress-maintenance-skills",
+      "source": "./",
+      "description": "Agent Skills that help Claude Code and Codex maintain WordPress sites safely: plan plugin, theme and core updates in risk-ordered batches, find the plugin behind a bug by binary search, verify backups and run restore drills, respond to outages with a calm runbook and status updates in English and Bangla, turn PageSpeed Insights results into WordPress Core Web Vitals fixes, and review wp-config.php and the site for security hardening. Read-only helpers; nothing is changed without your confirmation.",
+      "category": "development",
+      "tags": [
+        "wordpress",
+        "wordpress-maintenance",
+        "wp-cli",
+        "plugin-updates",
+        "plugin-conflict",
+        "backups",
+        "disaster-recovery",
+        "incident-response",
+        "uptime",
+        "core-web-vitals",
+        "pagespeed",
+        "wordpress-security",
+        "agent-skills",
+        "claude-code",
+        "codex"
+      ],
+      "skills": [
+        "./skills/update-safety-check",
+        "./skills/plugin-conflict-isolation",
+        "./skills/backup-restore-drill",
+        "./skills/uptime-incident-runbook",
+        "./skills/core-web-vitals-fixes",
+        "./skills/security-hardening-review"
+      ]
+    }
+  ]
+}
