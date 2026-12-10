@@ -132,7 +132,7 @@ Fix first:
 **wp-config.php review** (values are never printed):
 
 ```text
-$ python3 skills/security-hardening-review/scripts/wp_config_check.py wp-config-bad.php
+$ python3 skills/security-hardening-review/scripts/wp_config_check.py tests/fixtures/wp-config-bad.php
 tests/fixtures/wp-config-bad.php: 13 finding(s)
   [HIGH] salts-missing: keys/salts missing or placeholder: LOGGED_IN_SALT, NONCE_SALT, AUTH_KEY, SECURE_AUTH_KEY
       fix: Generate new ones with `wp config shuffle-salts` (logs everyone out)
