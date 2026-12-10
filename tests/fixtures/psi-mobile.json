@@ -1,0 +1,39 @@
+{
+  "id": "https://example.com/",
+  "loadingExperience": {
+    "id": "https://example.com/",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": {"percentile": 4600, "category": "SLOW"},
+      "INTERACTION_TO_NEXT_PAINT": {"percentile": 310, "category": "AVERAGE"},
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {"percentile": 18, "category": "AVERAGE"}
+    },
+    "overall_category": "SLOW"
+  },
+  "originLoadingExperience": {
+    "id": "https://example.com",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": {"percentile": 3900, "category": "AVERAGE"},
+      "INTERACTION_TO_NEXT_PAINT": {"percentile": 260, "category": "AVERAGE"},
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {"percentile": 9, "category": "FAST"}
+    }
+  },
+  "lighthouseResult": {
+    "requestedUrl": "https://example.com/",
+    "finalUrl": "https://example.com/",
+    "configSettings": {"formFactor": "mobile"},
+    "categories": {"performance": {"score": 0.41}},
+    "audits": {
+      "largest-contentful-paint": {"numericValue": 6120.4, "displayValue": "6.1 s", "score": 0.1},
+      "total-blocking-time": {"numericValue": 780.2, "displayValue": "780 ms", "score": 0.2},
+      "cumulative-layout-shift": {"numericValue": 0.21, "displayValue": "0.21", "score": 0.4},
+      "server-response-time": {"title": "Reduce initial server response time", "score": 0, "displayValue": "Root document took 1,320 ms", "details": {"overallSavingsMs": 1220, "items": [{"url": "https://example.com/"}]}},
+      "render-blocking-resources": {"title": "Eliminate render-blocking resources", "score": 0.3, "details": {"overallSavingsMs": 950, "items": [{"url": "https://example.com/wp-content/plugins/page-builder/css/frontend.min.css"}, {"url": "https://example.com/wp-includes/js/jquery/jquery.min.js"}]}},
+      "lcp-lazy-loaded": {"title": "Largest Contentful Paint image was lazily loaded", "score": 0, "details": {"items": [{"node": {"snippet": "<img src=\"/wp-content/uploads/2026/11/hero.jpg\" loading=\"lazy\">"}}]}},
+      "unsized-images": {"title": "Image elements do not have explicit width and height", "score": 0.5, "details": {"items": [{"url": "https://example.com/wp-content/uploads/2026/11/banner.png"}]}},
+      "third-party-summary": {"title": "Reduce the impact of third-party code", "score": 0.2, "metricSavings": {"TBT": 420}, "details": {"items": [{"url": "https://chat-widget.example.net/loader.js"}]}},
+      "unused-css-rules": {"title": "Reduce unused CSS", "score": 0.5, "details": {"overallSavingsMs": 300, "items": [{"url": "https://example.com/wp-content/themes/studio/style.css"}]}},
+      "uses-text-compression": {"title": "Enable text compression", "score": 1, "details": {"overallSavingsMs": 0, "items": []}},
+      "font-display": {"title": "Ensure text remains visible during webfont load", "score": null}
+    }
+  }
+}

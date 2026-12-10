@@ -1,0 +1,12 @@
+contact-forms-lite
+gallery-grid
+seo-tools
+image-optimizer
+shop-checkout-pro
+cache-booster
+cookie-notice-lite
+related-posts
+social-share
+backup-helper
+analytics-tag
+redirect-manager

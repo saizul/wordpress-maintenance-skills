@@ -1,0 +1,8 @@
+[
+  {"name": "classic-editor", "status": "active", "update": "available", "version": "1.6.6", "update_version": "1.6.7", "auto_update": "off"},
+  {"name": "contact-forms-lite", "status": "active", "update": "available", "version": "5.9.8", "update_version": "5.10.0", "auto_update": "off"},
+  {"name": "shop-checkout-pro", "status": "active", "update": "available", "version": "8.9.3", "update_version": "9.0.0", "auto_update": "off"},
+  {"name": "gallery-grid", "status": "active", "update": "available", "version": "2.1.0", "update_version": "2.2.0", "auto_update": "off"},
+  {"name": "old-slider", "status": "inactive", "update": "available", "version": "3.0.0", "update_version": "4.0.0", "auto_update": "off"},
+  {"name": "seo-tools", "status": "active", "update": "none", "version": "21.3", "update_version": "", "auto_update": "off"}
+]
